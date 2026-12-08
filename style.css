@@ -14,7 +14,8 @@ body {
 
 .circle-container {
     position: fixed;
-    bottom:-30%;
+    bottom:-300px;
+    width: 100%;
     left: 0;
     display: flex;
     flex-direction: row;
@@ -24,7 +25,7 @@ body {
 }
 
 .circle1 {
-    width: 1040px;
+    width: 50%;
     height: 365px;
     background-color: #D3B895;
     border-radius: 1040px;
@@ -33,7 +34,7 @@ body {
 }
 
 .circle2 {
-    width: 1040px;
+    width: 50%;
     height: 430px;
     background-color: #B89A77;
     border-radius: 1040px;
@@ -60,7 +61,7 @@ body {
 
 #house {
     position: fixed;
-    bottom: 10%;
+    bottom: 3%;
     left: 50%;
     transform: translateX(-50%);
     width: 200px;
@@ -131,7 +132,7 @@ body {
 
 #santiago {
     position: fixed;
-    bottom: 13%;
+    bottom: 60px;
     left: 15%;
     width: 70px;
     height: 150px;
@@ -190,7 +191,7 @@ body {
 
 #chest {
     position: fixed;
-    bottom: 13%;
+    bottom: 8%;
     left: 24%;
     width: 90px;
     height: 55px;
@@ -214,7 +215,7 @@ body {
 #pyramid {
     position: fixed;
     bottom: 18%;
-    left: 40%;
+    left: 55%;
     width: 300px;
     height: 170px;
     z-index: 1;
