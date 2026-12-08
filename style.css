@@ -1,0 +1,244 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: theodosia-condensed, sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    height:600vh;
+    background-color: #F3E7D6;
+}
+
+.circle-container {
+    position: fixed;
+    bottom:-30%;
+    left: 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-end;
+    gap: 0px;
+}
+
+.circle1 {
+    width: 1040px;
+    height: 365px;
+    background-color: #D3B895;
+    border-radius: 1040px;
+    margin-right: -100px;
+    transition: background-color 1s ease;
+}
+
+.circle2 {
+    width: 1040px;
+    height: 430px;
+    background-color: #B89A77;
+    border-radius: 1040px;
+    transition: background-color 1s ease;
+}
+
+.circle1.dusk {
+    background-color: #E3B85C;
+}
+
+.circle2.dusk {
+    background-color: #CEA34C;
+}
+
+#intro {
+    position: fixed;
+    bottom: 50%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 24px;
+    color: #392D22;
+    transition: opacity 1s ease;
+}
+
+#house {
+    position: fixed;
+    bottom: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 200px;
+    height: 200px;
+    background-color: #D0BCA4;
+    transition: opacity 1s ease;
+}
+
+#house .roof {
+    position: absolute;
+    top: -60px;
+    left: -30px;
+    width: 0px;
+    height: 0px;
+    border-style: solid;
+    border-width: 0 130px 60px 130px;
+    border-color: transparent transparent #A67C52 transparent;
+}
+
+
+#text4 {
+    position: fixed;
+    bottom: 50%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 24px;
+    color: #392D22;
+    opacity: 0;
+    transition: opacity 1s ease;
+    text-align: center;
+}
+
+#text5 {
+    position: fixed;
+    bottom: 50%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 24px;
+    color: #392D22;
+    opacity: 0;
+    transition: opacity 1s ease;
+    text-align: center;
+}
+
+.bubble {
+    position: fixed;
+    bottom: 40%;
+    left: 13%;
+    width: 360px;
+    padding: 20px 24px;
+    font-size: 22px;
+    color: #4B3A2E;
+    background-color: #FFFAF2;
+    border-radius: 18px;
+    opacity: 0;
+    transition: opacity 1s ease;
+}
+
+.bubble::after {
+    content: "";
+    position: absolute;
+    bottom: -18px;
+    left: 80px;
+    border-width: 18px 18px 0 0;
+    border-style: solid;
+    border-color: #FFFAF2 transparent transparent transparent;
+}
+
+#santiago {
+    position: fixed;
+    bottom: 13%;
+    left: 15%;
+    width: 70px;
+    height: 150px;
+    z-index: 1;
+    opacity: 0;
+    transition: opacity 1s ease;
+}
+
+#santiago div {
+    position: absolute;
+}
+
+#santiago .head {
+    top: 0;
+    left: 14px;
+    width: 36px;
+    height: 36px;
+    background-color: #C69C72;
+    border-radius: 50%;
+}
+
+#santiago .robe {
+    top: 34px;
+    left: 7px;
+    width: 50px;
+    height: 70px;
+    background-color: #8B6C47;
+    border-radius: 20px 20px 6px 6px;
+}
+
+#santiago .leg1,
+#santiago .leg2 {
+    top: 100px;
+    width: 12px;
+    height: 50px;
+    background-color: #4B3A2E;
+    border-radius: 6px;
+}
+
+#santiago .leg1 {
+    left: 17px;
+}
+
+#santiago .leg2 {
+    left: 35px;
+}
+
+#santiago .staff {
+    top: 10px;
+    left: 62px;
+    width: 6px;
+    height: 140px;
+    background-color: #775B41;
+    border-radius: 3px;
+}
+
+#chest {
+    position: fixed;
+    bottom: 13%;
+    left: 24%;
+    width: 90px;
+    height: 55px;
+    background-color: #B88745;
+    border-radius: 8px;
+    z-index: 1;
+    opacity: 0;
+    transition: opacity 1s ease;
+}
+
+#chest .lid {
+    position: absolute;
+    top: -22px;
+    left: -7px;
+    width: 104px;
+    height: 28px;
+    background-color: #DDB260;
+    border-radius: 10px;
+}
+
+#pyramid {
+    position: fixed;
+    bottom: 18%;
+    left: 40%;
+    width: 300px;
+    height: 170px;
+    z-index: 1;
+    opacity: 0;
+    transition: opacity 1s ease;
+}
+
+#pyramid div {
+    position: absolute;
+    bottom: 0;
+    width: 0;
+    height: 0;
+    border-style: solid;
+    border-color: transparent;
+}
+
+#pyramid .big {
+    left: 0;
+    border-width: 0 110px 170px 110px;
+    border-bottom-color: #B99A76;
+}
+
+#pyramid .small {
+    left: 170px;
+    border-width: 0 65px 100px 65px;
+    border-bottom-color: #D5B58B;
+}
